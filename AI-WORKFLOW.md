@@ -84,6 +84,23 @@ Most of the commits are the owner's, which is the point of the admin: the owner 
 
 The features, and how the builds went from 20 minutes back to under one: **[Two more weeks →](MORE-CHANGES.md)**
 
+### The six weeks after that
+
+The same count from October 17 to November 28.
+
+| | |
+|---|---|
+| Pull requests into the live branch | 7: five features, one clean-up and one fix |
+| Commits on the live branch | 594 |
+| Made by the admin when a product or setting was saved | 557, of which 555 by the owner |
+| Co-authored with Claude | 18 |
+| Merge commits (pull requests, and keeping the `dev` branch up to date) | 19 |
+| Release tags added | 7 |
+
+Almost every commit was the owner's: the shop grew from 69 pieces to 287, all saved from a phone. My work went into fewer, larger changes, including the reviews page and the About us page, each released in a single evening.
+
+The reviews page and the About us page: **[Six more weeks →](REVIEWS-AND-ABOUT.md)**
+
 ## What I would tell another developer
 
 - **Give it real reference material.** Three screenshots of the shop's own listings did more for the designs than any adjectives I could have written.

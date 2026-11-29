@@ -119,4 +119,6 @@ The owner's work went on throughout: 196 saves in these two weeks, including 52 
 
 ---
 
+What came next: a customer reviews page and an About us page, in [Six more weeks →](REVIEWS-AND-ABOUT.md)
+
 The source code and the shop's content are kept in a private repository. Back to the [README](README.md).

@@ -2,7 +2,7 @@
 
 A product catalog for a small shop that sells handmade, one-of-a-kind crystal jewelry. Visitors browse the pieces, then message the owner on Instagram or Facebook to buy. There is no checkout. The owner adds and edits pieces from a phone, and every piece keeps its page after it sells.
 
-**See it live:** https://aquamarine-jewelry-store.gilbert-lee-tech.workers.dev (69 handmade pieces, all added by the owner from a phone)
+**See it live:** https://aquamarine-jewelry-store.gilbert-lee-tech.workers.dev (287 handmade pieces, all added by the owner from a phone)
 
 ## From an idea to a product
 
@@ -19,6 +19,7 @@ This project did not end where it started. I first built the shop on Shopify. A 
 5. **Handover.** A logo, an owner's guide in English and Chinese, and a tagged first release.
 6. **After launch.** Three changes the owner asked for, live within a day and a half.
 7. **Two more weeks.** Photo crops, phone apps, a Sale option, Marketplace links, and builds back from 20 minutes to under one.
+8. **Six more weeks.** A customer reviews page, and an About us page the owner arranges herself.
 
 **[Read the full journey →](JOURNEY.md)**
 
@@ -38,6 +39,7 @@ I did this with Claude Code, Anthropic's AI coding tool, as my pair programmer. 
 - 22 commits across the two private repositories: 15 co-authored with Claude, 6 made by the admin when a product was saved, and 1 by hand.
 - Six design prototypes and six logos in one evening, with the chosen design live the same night.
 - In the two weeks after launch: 10 pull requests into the live site, 22 commits co-authored with Claude, and 196 saves by the owner from a phone.
+- In the six weeks after that: 7 pull requests into the live site, 18 commits co-authored with Claude, and 555 saves by the owner from a phone.
 
 **[See how I worked, and what went wrong along the way →](AI-WORKFLOW.md)**
 
@@ -64,6 +66,16 @@ The owner filled the shop with 69 pieces in two weeks and kept asking: choose wh
 The growing catalog also exposed a problem nobody had asked about. A save that went live in a minute at launch took 20 minutes two weeks later, while every build passed. The build logs showed the site was built twice and every photo resized from scratch, every time. A save is now live in 52 seconds.
 
 **[See the four features and the build fix →](MORE-CHANGES.md)**
+
+## Six more weeks: customer reviews and an About us page
+
+| Customer reviews | About us, in the admin |
+|---|---|
+| <img src="docs/images/reviews-page-phone.jpg" alt="The Reviews page with a five-star headline and quote cards" width="260"> | <img src="docs/images/admin-about-sections-phone.jpg" alt="The admin's list of About us sections, each with up and down arrows" width="260"> |
+
+By late November the shop had 287 pieces. The owner's Marketplace reviews had been saved as two "products" in a "Review" category; they now have their own page, with 98 reviews split out of 26 screenshot collages and new ones added from the admin. The shop's story, rules, shipping and FAQ moved from the end of every listing to one About us page, made of sections the owner adds, removes and reorders herself.
+
+**[See the reviews page and the About us page →](REVIEWS-AND-ABOUT.md)**
 
 ## Shopify versus the catalog
 
